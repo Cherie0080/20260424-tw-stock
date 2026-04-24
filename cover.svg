@@ -1,0 +1,14 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF9F2"/><stop offset="1" stop-color="#F4E7D5"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1032" cy="120" r="150" fill="#F2DEC4" fill-opacity="0.8"/>
+  <rect x="62" y="54" width="1076" height="522" rx="32" fill="#FFFDF9" stroke="#EADBCB"/>
+  <text x="98" y="116" fill="#B58A55" font-family="Arial, Noto Sans TC, sans-serif" font-size="22" font-weight="800">Rich Cherie × 台股模板</text>
+  <text x="98" y="210" fill="#171513" font-family="Arial, Noto Sans TC, sans-serif" font-size="60" font-weight="800">台股預習 / 複盤模板</text>
+  <text x="98" y="284" fill="#726A62" font-family="Arial, Noto Sans TC, sans-serif" font-size="28" font-weight="500">可用於每日預習、每日複盤、</text>
+  <text x="98" y="324" fill="#726A62" font-family="Arial, Noto Sans TC, sans-serif" font-size="28" font-weight="500">價值區整理與社群圖卡延伸。</text>
+  <rect x="98" y="462" width="180" height="56" rx="28" fill="#15181D"/>
+  <text x="145" y="498" fill="#FFFFFF" font-family="Arial, Noto Sans TC, sans-serif" font-size="26" font-weight="800">台股版本</text>
+  <rect x="294" y="462" width="220" height="56" rx="28" fill="#F1D8B7"/>
+  <text x="336" y="498" fill="#231F1C" font-family="Arial, Noto Sans TC, sans-serif" font-size="26" font-weight="800">日期-tw-stock</text>
+</svg>
